@@ -1,0 +1,14 @@
+{
+  "model": "Qwen2.5-Coder-1.5B + SFT LoRA + GRPO LoRA",
+  "evaluation_dataset": "APPS held-out test set",
+  "total_problems": 377,
+  "passed_problems": 22,
+  "failed_problems": 239,
+  "runtime_errors": 107,
+  "timeouts": 9,
+  "missing_test_data": 0,
+  "problem_pass_rate": 0.058355437665782495,
+  "total_test_cases": 10786,
+  "passed_test_cases": 1794,
+  "test_case_pass_rate": 0.16632671982199146
+}

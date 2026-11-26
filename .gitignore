@@ -1,0 +1,106 @@
+
+# ==========================================
+# PYTHON
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# VIRTUAL ENVIRONMENTS
+# ==========================================
+venv/
+.venv/
+env/
+ENV/
+.virtualenv/
+
+# ==========================================
+# ENVIRONMENT VARIABLES / SECRETS
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# ==========================================
+# DATASETS - KEEP OUT OF GITHUB
+# ==========================================
+data_pipeline/raw/APPS/
+data_pipeline/processed/
+data/processed/
+datasets/
+dataset/
+data/raw/
+
+# ==========================================
+# MODEL CHECKPOINTS / WEIGHTS
+# ==========================================
+checkpoints/
+models/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.ckpt
+*.h5
+*.gguf
+
+# ==========================================
+# TRAINING OUTPUTS / LOGS
+# ==========================================
+runs/
+wandb/
+tensorboard/
+logs/
+*.log
+training_outputs/
+evaluation_results/
+generated_outputs/
+
+# ==========================================
+# CACHE
+# ==========================================
+.cache/
+.huggingface/
+transformers_cache/
+*.tmp
+*.temp
+
+# ==========================================
+# JUPYTER
+# ==========================================
+.ipynb_checkpoints/
+
+# ==========================================
+# IDE / EDITORS
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================================
+# OPERATING SYSTEM
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# GIT / TEMPORARY FILES
+# ==========================================
+*.bak
+*.orig
